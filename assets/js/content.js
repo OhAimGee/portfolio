@@ -219,6 +219,7 @@ window.CONTENT = {
         title: "Langues",
         items: [
           { l: "Français", v: "Langue maternelle" },
+          { l: "Créole réunionnais", v: "Langue maternelle" },
           { l: "Anglais", v: "C1 — CECRL" },
         ],
       },
@@ -606,6 +607,7 @@ window.CONTENT = {
         title: "Languages",
         items: [
           { l: "French", v: "Native speaker" },
+          { l: "Reunion Creole", v: "Native speaker" },
           { l: "English", v: "C1 — CEFR" },
         ],
       },

@@ -77,7 +77,7 @@ h1, h2, h3, p { margin: 0; }
   display: flex;
   align-items: center;
   gap: 12px;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   height: 58px;
   padding: 0 var(--pad-x);
   background: rgba(11, 17, 19, 0.92);
@@ -89,11 +89,15 @@ h1, h2, h3, p { margin: 0; }
 }
 .topbar__sep { color: var(--ink-faint); }
 .topbar__mark { color: var(--a); }
+.topbar__logo { height: 17px; width: auto; flex-shrink: 0; }
+.topbar__role,
+.topbar__mark { white-space: nowrap; }
 .topbar__actions {
   margin-left: auto;
   display: flex;
   align-items: center;
   gap: 12px;
+  flex-shrink: 0;
 }
 .topbar__cta {
   color: var(--ink);
@@ -465,6 +469,14 @@ h1, h2, h3, p { margin: 0; }
   .table--brief .table__row { grid-template-columns: minmax(0, 1fr); }
   .tl__row { grid-template-columns: minmax(0, 1fr); }
   .section__aside { margin-left: 0; }
+}
+
+/* Topbar compacte : le logo, la mention SD·MM et les actions suffisent. */
+@media (max-width: 620px) {
+  .topbar { gap: 10px; }
+  .topbar__role,
+  .topbar__sep { display: none; }
+  .topbar__cta { padding: 7px 10px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

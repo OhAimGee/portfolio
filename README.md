@@ -1,6 +1,12 @@
 # Portfolio — Raphaël Legros, Consultant ERP SAP
 
-Site statique, écrit à la main. Aucune dépendance, aucun build.
+Site statique développé avec l'assistance de l'IA. Aucune dépendance, aucun build.
+
+Outils utilisés : **Claude** (claude.ai) pour la direction graphique et les
+maquettes, **GitHub Copilot CLI** propulsé par **Claude Opus 5** pour
+l'intégration, les correctifs et le déploiement, **Microsoft Copilot** pour le
+logo. Le code produit est du HTML, CSS et JavaScript standard, relu et validé
+avant publication.
 
 ## Contenu
 

@@ -191,7 +191,7 @@ window.EN = {
 
   /* ----------------------------------------------------------- footer -- */
   "ft.line": "RAPHAËL LEGROS — SAP ERP CONSULTANT, LYON, FRANCE",
-  "ft.built": "HAND-WRITTEN HTML, CSS AND JAVASCRIPT",
+  "ft.built": "BUILT WITH AI ASSISTANCE — CLAUDE (ART DIRECTION), GITHUB COPILOT CLI / CLAUDE OPUS 5 (INTEGRATION AND DEPLOYMENT), MICROSOFT COPILOT (LOGO)",
   "ft.top": "BACK TO TOP ↑",
 
   /* Libellés injectés par CSS dans le tableau des projets en vue mobile. */

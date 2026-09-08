@@ -26,8 +26,9 @@ window.EN = {
   "idx.2": "02 SAP projects",
   "idx.3": "03 Skills",
   "idx.4": "04 Background",
-  "idx.5": "05 Passing it on",
-  "idx.6": "06 Contact",
+  "idx.5": "05 Career plan",
+  "idx.6": "06 Passing it on",
+  "idx.7": "07 Contact",
 
   /* ------------------------------------------------------------- hero -- */
   "hero.kicker": "// PROFILE SHEET — REV. 2026.09",
@@ -160,6 +161,25 @@ window.EN = {
   "parc.r5": "Vocational baccalaureate in electronic and digital systems",
   "parc.o5": "LYCÉE VAL DE MURIGNY / LYCÉE JEAN PERRIN, REIMS",
   "parc.b5": "A first grounding in systems, signal and methodical fault-finding.",
+
+  /* ------------------------------------------- projet professionnel -- */
+  "pp.title": "CAREER PLAN",
+  "pp.aside": "Learn, understand, experiment, then build something of my own.",
+
+  "pp.h1": "SHORT TERM · 2026 → 2027",
+  "pp.t1": "Getting into the SAP consultant role",
+  "pp.b1":
+    "Complete the certification, then the 630-hour internship, with one clear aim: to understand business processes in depth, what digital transformation really involves, and how an information system actually shapes a company.",
+
+  "pp.h2": "FIRST FIVE YEARS",
+  "pp.t2": "Building broad, credible experience",
+  "pp.b2":
+    "Take on rollout, optimisation, migration and change-management assignments across deliberately varied organisations: small and mid-sized companies, large groups, consultancies and public bodies. A wide grounding rather than premature specialisation.",
+
+  "pp.h3": "MEDIUM TERM",
+  "pp.t3": "Founding my own IT services company",
+  "pp.b3":
+    "A company built on three realities: process automation and optimisation, the impact of AI on information systems, and France's drive for digital sovereignty — solutions that are well understood, secure and built to last.",
 
   /* ------------------------------------------------------ transmission -- */
   "trans.title": "PASSING IT ON",

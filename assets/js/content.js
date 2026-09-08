@@ -137,6 +137,12 @@ window.EN = {
   "parc.title": "BACKGROUND",
   "parc.aside": "A career change, but not a clean break: the through-line has been the same for fifteen years.",
   "parc.now": "● CURRENT",
+  "parc.soon": "◇ PLANNED",
+
+  "parc.r0": "APEL — accreditation of prior experiential learning, Bachelor + 4 level in software development",
+  "parc.o0": "ACCREDITATION OF PRIOR EXPERIENTIAL LEARNING",
+  "parc.b0":
+    "A process under way to have my development experience formally recognised at Bachelor + 4 level: professional qualification, delivered web projects, ABAP work and open-source guidance tools.",
 
   "parc.r1": "SAP ERP Consultant certification — SD specialisation",
   "parc.b1":
@@ -177,8 +183,6 @@ window.EN = {
   "ct.lede":
     "I am looking for a 630-hour internship from 7 December 2026 to 21 April 2027, in the Lyon area or anywhere in France. Configuration, data migration, user support: all three interest me.",
   "ct.mail": "EMAIL",
-  "ct.phone": "PHONE",
-  "ct.phoneVal": "+33 7 62 55 32 42",
   "ct.practical": "PRACTICAL",
   "ct.p1": "Based in Lyon — available across France and Europe",
   "ct.p2": "Full driving licence, own car",

@@ -369,6 +369,7 @@ h1, h2, h3, p { margin: 0; }
 .tl__row:first-of-type { border-top: 1px solid var(--line-strong); }
 .tl__date { font-family: var(--mono); font-size: 12px; color: var(--ink-faint); }
 .tl__date--now { color: var(--a); }
+.tl__date--soon { color: var(--ink-mute); }
 .tl__now {
   font-family: var(--mono);
   font-size: 10px;
@@ -376,6 +377,7 @@ h1, h2, h3, p { margin: 0; }
   color: var(--a);
   margin-top: 6px;
 }
+.tl__now--soon { color: var(--ink-mute); }
 .tl__role { color: var(--ink-strong); font-weight: 500; font-size: 16px; margin-bottom: 4px; }
 .tl__org {
   font-family: var(--mono);

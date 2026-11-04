@@ -14,7 +14,7 @@ window.EN = {
   /* ------------------------------------------------------------- méta -- */
   "meta.title": "Raphaël Legros — SAP ERP Consultant, SD & MM specialisation",
   "meta.desc":
-    "SAP ERP consultant in certified training, specialising in SD and MM. Four S/4HANA assignments delivered. Available for an internship from 7 December 2026 to 21 April 2027, Lyon and France.",
+    "SAP ERP consultant in certified training, specialising in SD and MM. Six-month internship at Maped as an SAP SD techno-functional consultant, starting 7 December 2026.",
 
   /* ------------------------------------------------------------- UI ---- */
   "ui.skip": "Skip to content",
@@ -31,15 +31,18 @@ window.EN = {
   "idx.7": "07 Contact",
 
   /* ------------------------------------------------------------- hero -- */
-  "hero.kicker": "// PROFILE SHEET — REV. 2026.09",
+  "hero.kicker": "// PROFILE SHEET — REV. 2026.11",
   "hero.lede":
     "I turn a business need into an SAP solution that is reliable, tested and documented. Trained as a web developer, fifteen years on the line in professional kitchens: I can read an information system, and I can hold a deadline.",
   "hero.alt": "Portrait of Raphaël Legros",
   "hero.mail": "CONTACT →",
 
   /* ------------------------------------------------------------ strip -- */
-  "strip.avail": "AVAILABILITY",
-  "strip.availNote": "630 h · agreement through SproCLUB / CCI Lyon Formation Pro",
+  "strip.avail": "UPCOMING INTERNSHIP",
+  "strip.role": "SAP SD techno-functional consultant",
+  "strip.availNote": "From",
+  "strip.date": "7 December 2026",
+  "strip.duration": "6 months",
   "strip.cert": "TARGET CERTIFICATIONS",
   "strip.certNote": "SD (Sales) · MM (Sourcing & Procurement)",
   "strip.base": "BASE / MOBILITY",
@@ -56,7 +59,7 @@ window.EN = {
   "profil.k1": "Current training",
   "profil.v1": "SAP ERP Consultant",
   "profil.d1":
-    "SproCLUB / CCI Lyon Formation Pro, 1,540 hours. Target certifications: C_TS462 (SD) and C_TS452 (MM).",
+    "SproCLUB / CCI Lyon Formation Pro. Target certifications: C_TS462 (SD) and C_TS452 (MM).",
   "profil.k2": "Delivered",
   "profil.v2": "4 S/4HANA assignments",
   "profil.d2":
@@ -145,9 +148,13 @@ window.EN = {
   "parc.b0":
     "A process under way to have my development experience formally recognised at Bachelor + 4 level: professional qualification, delivered web projects, ABAP work and open-source guidance tools.",
 
+  "parc.internStatus": "◇ UPCOMING",
+  "parc.internRole": "SAP SD techno-functional consultant",
+  "parc.internBody": "Six-month internship starting 7 December 2026.",
+
   "parc.r1": "SAP ERP Consultant certification — SD specialisation",
   "parc.b1":
-    "SD and MM business processes, S/4HANA configuration, data migration, requirements gathering, ABAP fundamentals. 910 hours of training, then a 630-hour internship.",
+    "SD and MM business processes, S/4HANA configuration, data migration, requirements gathering, ABAP fundamentals. 910 hours of training.",
   "parc.r2": "Cook · Chef de partie · Sous-chef",
   "parc.o2": "HANOI CA PHE (LYON) · AU BUREAU (REIMS) · MAHÉ LABOURDONNAIS (RÉUNION ISLAND) · VOYOU (NANCY)",
   "parc.b2":
@@ -169,7 +176,7 @@ window.EN = {
   "pp.h1": "SHORT TERM · 2026 → 2027",
   "pp.t1": "Getting into the SAP consultant role",
   "pp.b1":
-    "Complete the certification, then the 630-hour internship, with one clear aim: to understand business processes in depth, what digital transformation really involves, and how an information system actually shapes a company.",
+    "Complete the certification and my internship at Maped as an SAP SD techno-functional consultant, with one clear aim: to understand business processes in depth, what digital transformation really involves, and how an information system actually shapes a company.",
 
   "pp.h2": "FIRST FIVE YEARS",
   "pp.t2": "Building broad, credible experience",
@@ -201,7 +208,7 @@ window.EN = {
   /* ---------------------------------------------------------- contact -- */
   "ct.title": "CONTACT",
   "ct.lede":
-    "I am looking for a 630-hour internship from 7 December 2026 to 21 April 2027, in the Lyon area or anywhere in France. Configuration, data migration, user support: all three interest me.",
+    "I will undertake a six-month internship at Maped as an SAP SD techno-functional consultant, starting 7 December 2026. Configuration, data migration, user support: all three interest me.",
   "ct.mail": "EMAIL",
   "ct.practical": "PRACTICAL",
   "ct.p1": "Based in Lyon — available across France and Europe",

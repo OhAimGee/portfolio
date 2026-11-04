@@ -18,6 +18,7 @@ window.EN = {
 
   /* ------------------------------------------------------------- UI ---- */
   "ui.skip": "Skip to content",
+  "ui.downloadCv": "Download my CV",
   "ui.langLabel": "Lire ce site en français",
   "tb.role": "SAP-ERP-CONSULTANT",
   "tb.contact": "CONTACT",

@@ -2,10 +2,9 @@
 
 Site statique développé avec l'assistance de l'IA. Aucune dépendance, aucun build.
 
-Outils utilisés : **Claude** (claude.ai) pour la direction graphique et les
-maquettes, **GitHub Copilot CLI** propulsé par **Claude Opus 5** pour
-l'intégration, les correctifs et le déploiement, **Microsoft Copilot** pour le
-logo. Le code produit est du HTML, CSS et JavaScript standard, relu et validé
+Outils utilisés : **Claude Design** pour la direction graphique et les
+maquettes, **Claude Code** pour l'intégration, les correctifs et le déploiement,
+**Microsoft Copilot** pour le logo. Le code produit est du HTML, CSS et JavaScript standard, relu et validé
 avant publication.
 
 ## Contenu
@@ -14,8 +13,8 @@ avant publication.
 index.html              français écrit en dur — s'affiche sans JavaScript
 assets/css/style.css
 assets/js/content.js    la traduction anglaise, et rien d'autre
-assets/js/app.js        bascule FR/EN + surlignage de l'index latéral
-assets/img/             portrait.png, logo.png
+assets/js/app.js        bascule FR/EN + surlignage du menu
+assets/img/             portrait.jpg (affiché), portrait.png (original), logos
 cv/                     CV-Raphael-Legros-SAP-SD-MM.pdf (CV téléchargeable)
 cv/source/              cv.html + portrait-cv.jpg (source du CV PDF)
 ```
@@ -45,15 +44,18 @@ jour sans recharger la page — `…/?lang=en` est partageable tel quel.
 
 ## Personnaliser
 
-Toutes les couleurs sont dans `:root` en haut de `style.css`. L'accent ambre :
+Toutes les couleurs et les ombres sont dans `:root` en haut de `style.css`.
+L'accent bleu :
 
 ```css
---a: #E7B575;
+--accent: #1F5FD6;
 ```
 
-Le portrait est désaturé par la règle `.hero__portrait { filter: ... }` — supprimer la ligne pour la version couleur.
+Les ombres (`--shadow-sm`, `--shadow-md`, `--shadow-lg`, `--shadow-accent`)
+donnent du relief aux cartes, à la photo et aux boutons ; il suffit de les
+alléger ici pour un rendu plus plat.
 
 ## Notes
 
 - Feuille d'impression incluse : `Ctrl/Cmd + P` produit une fiche lisible sur fond blanc.
-- Responsive à 900 px (le tableau des projets passe en libellés empilés) et 720 px (index latéral masqué).
+- Responsive à 900 px (menu masqué, grilles réduites) et 640 px (une seule colonne).

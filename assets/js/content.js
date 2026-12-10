@@ -20,73 +20,39 @@ window.EN = {
   "ui.skip": "Skip to content",
   "ui.downloadCv": "Download my CV",
   "ui.langLabel": "Lire ce site en français",
-  "tb.role": "SAP-ERP-CONSULTANT",
-  "tb.contact": "CONTACT",
 
-  "idx.1": "01 Profile",
-  "idx.2": "02 SAP projects",
-  "idx.3": "03 Skills",
-  "idx.4": "04 Background",
-  "idx.5": "05 Career plan",
-  "idx.6": "06 Passing it on",
-  "idx.7": "07 Contact",
+  "nav.profil": "Profile",
+  "nav.projets": "Projects",
+  "nav.competences": "Skills",
+  "nav.parcours": "Background",
+  "nav.formations": "Training",
+  "nav.cta": "Get in touch",
 
   /* ------------------------------------------------------------- hero -- */
-  "hero.kicker": "// PROFILE SHEET — REV. 2026.12",
-  "hero.title": "DEVELOPER · SAP CONSULTANT · BUSINESS ANALYST",
+  "hero.badge": "Certified in SAP S/4HANA Sales — 100% score",
+  "hero.title": "Developer · SAP Consultant · Business Analyst",
   "hero.lede":
     "I turn a business need into an SAP solution that is reliable, tested and documented. Trained as a web developer, fifteen years on the line in professional kitchens: I can read an information system, and I can hold a deadline.",
   "hero.alt": "Portrait of Raphaël Legros",
-  "hero.mail": "CONTACT →",
 
-  /* ------------------------------------------------------------ strip -- */
-  "strip.avail": "CURRENT INTERNSHIP",
-  "strip.role": "SAP SD techno-functional consultant",
-  "strip.availNote": "Until",
-  "strip.date": "7 June 2027",
-  "strip.next": "available afterwards",
-  "strip.cert": "SAP CERTIFICATION",
-  "strip.certNote": "S/4HANA Sales (SD) — passed with 100%",
-  "strip.certNote2": "Joule (SAP AI) — certification in progress",
-  "strip.base": "BASE / MOBILITY",
-  "strip.baseVal": "LYON, FRANCE — FR / EU",
-  "strip.baseNote": "Full driving licence, own car",
-
-  /* ----------------------------------------------------------- profil -- */
-  "profil.title": "AT A GLANCE",
-  "profil.aside": "What a recruiter needs to know in ten seconds.",
-  "profil.hKey": "KEY",
-  "profil.hVal": "VALUE",
-  "profil.hDet": "DETAIL",
-
-  "profil.k0": "Right now",
-  "profil.v0": "Internship at Maped",
-  "profil.d0":
-    "SAP SD techno-functional consultant until 7 June 2027. Then open to any IT opportunity where my skills fit.",
-  "profil.k1": "Certification",
-  "profil.v1": "SAP S/4HANA Sales",
-  "profil.d1":
-    "C_TS462 passed with a score of 100%, after 910 hours of SAP ERP consultant training — SproCLUB / CCI Lyon Formation Pro. Master's-level equivalent (French Bac +5).",
-  "profil.k2": "Delivered",
-  "profil.v2": "6 S/4HANA assignments",
-  "profil.d2":
-    "Configuration and test plan for an Order to Cash flow, data migration, mass creation of business partners, functional specification and ABAP development, end-to-end incident resolution.",
-  "profil.k3": "Technical base",
-  "profil.v3": "Web developer",
-  "profil.d3":
-    "French professional qualification in web and mobile development. ABAP reading and debugging, Open SQL, PHP, JavaScript, Git.",
-  "profil.k4": "Before the switch",
-  "profil.v4": "15 years in kitchens",
-  "profil.d4":
-    "From commis to head chef, in fine dining as well as institutional catering. Team coordination, real-time prioritising, service under pressure.",
+  /* ------------------------------------------------------------ facts -- */
+  "facts.title": "At a glance",
+  "facts.k1": "Right now",
+  "facts.v1": "Internship at Maped",
+  "facts.d1": "SAP SD techno-functional consultant, until 7 June 2027.",
+  "facts.k2": "Certification",
+  "facts.d2":
+    "SAP ERP consultant training, master's-level equivalent (French Bac +5). Joule, SAP's AI: certification in progress.",
+  "facts.k3": "Availability",
+  "facts.v3": "June 2027",
+  "facts.d3": "Open to any IT opportunity. Based in Lyon, available across France and Europe.",
 
   /* ---------------------------------------------------------- projets -- */
-  "proj.title": "SAP S/4HANA PROJECTS",
-  "proj.count": "6 ASSIGNMENTS · FROM CONFIGURATION TO SUPPORT",
-  "proj.hMission": "ASSIGNMENT",
-  "proj.hCtx": "CONTEXT",
-  "proj.hAct": "ACTION",
-  "proj.hRes": "OUTCOME",
+  "proj.title": "SAP S/4HANA projects",
+  "proj.sub": "Six assignments, from configuration to user support.",
+  "proj.lCtx": "Context",
+  "proj.lAct": "Action",
+  "proj.lRes": "Outcome",
 
   "proj.n1": "Data migration with LSMW",
   "proj.c1": "A batch of equipment records to create in bulk from an Excel export, with no manual entry.",
@@ -122,14 +88,13 @@ window.EN = {
 
   "proj.tx3": "OPEN SQL · OOP · SE38",
   "proj.tx4": "ABAP · DEBUGGING · L2",
-  "proj.tx5": "SD · O2C · SPRO",
   "proj.tx6": "SD · O2C · TESTING",
 
-  "proj.tx": "TRANSACTIONS USED",
+  "proj.tx": "Transactions used",
 
   /* ------------------------------------------------------ compétences -- */
-  "comp.title": "SKILLS",
-  "comp.g1": "SAP & FUNCTIONAL",
+  "comp.title": "Skills",
+  "comp.g1": "SAP & functional",
   "comp.g1a": "Full SD cycle (Order to Cash): configuration and testing",
   "comp.g1b": "MM chain: purchasing, stock and goods movements",
   "comp.g1c": "S/4HANA configuration and master data",
@@ -137,12 +102,12 @@ window.EN = {
   "comp.g1e": "Writing functional specifications",
   "comp.g1f": "User support and ticket handling",
 
-  "comp.g2": "TECHNICAL",
+  "comp.g2": "Technical",
   "comp.g2b": "ABAP — reading, debugging, OOP",
   "comp.g2c": "Joule, SAP's AI — certification in progress",
   "comp.g2d": "Generative AI applied to professional workflows",
 
-  "comp.g3": "METHOD",
+  "comp.g3": "Method",
   "comp.g3a": "Listening to the actual user need",
   "comp.g3b": "Teaching and plain-language explanation",
   "comp.g3c": "Documenting as a habit",
@@ -150,7 +115,7 @@ window.EN = {
   "comp.g3e": "Team coordination",
   "comp.g3f": "Continuous ERP watch",
 
-  "comp.g4": "LANGUAGES",
+  "comp.g4": "Languages",
   "comp.l1": "French",
   "comp.l1v": "Native speaker",
   "comp.l2": "Reunion Creole",
@@ -159,11 +124,11 @@ window.EN = {
   "comp.l3v": "C1 — CEFR",
 
   /* ---------------------------------------------------------- parcours -- */
-  "parc.title": "BACKGROUND",
+  "parc.title": "Background",
   "parc.aside": "A career change, but not a clean break: the through-line has been the same for fifteen years.",
-  "parc.certified": "✓ CERTIFIED",
+  "parc.certified": "Certified",
 
-  "parc.internStatus": "● CURRENT",
+  "parc.internStatus": "Current",
   "parc.internRole": "SAP SD techno-functional consultant",
   "parc.internBody": "Six-month internship, from 7 December 2026 to 7 June 2027. Assignments covered by a non-disclosure agreement.",
 
@@ -171,78 +136,70 @@ window.EN = {
   "parc.b1":
     "SD and MM business processes, S/4HANA configuration, data migration, requirements gathering, ABAP fundamentals. 910 hours of training; C_TS462 certification (S/4HANA Sales) passed with 100%.",
   "parc.r2": "Commis · Cook · Chef de partie · Sous-chef · Head chef",
-  "parc.o2": "HANOI CA PHE (LYON) · AU BUREAU (REIMS) · MAHÉ LABOURDONNAIS (RÉUNION ISLAND) · VOYOU (NANCY)",
+  "parc.o2": "Hanoi Ca Phe (Lyon) · Au Bureau (Reims) · Mahé Labourdonnais (Réunion Island) · Voyou (Nancy)",
   "parc.b2":
     "Fine dining, brasserie and institutional catering: three scales, three ways of running a flow. Supplier orders, perishable stock, service throughput and fixed volumes — the daily reality of an SD / MM customer, seen from the inside.",
   "parc.r3": "Professional qualification — Web & Mobile Developer",
-  "parc.o3": "ID FORMATION, REIMS — THEN AN INTERNSHIP AT STUDIO VINGTROIS",
+  "parc.o3": "ID Formation, Reims — then an internship at studio Vingtrois",
   "parc.b3":
     "HTML5, CSS3, JavaScript, PHP, MySQL. End-of-course internship in a photo and video production agency: rebuilding the company website, from site structure to development.",
   "parc.r4": "WordPress certification",
   "parc.b4": "Administering, customising and deploying WordPress sites.",
   "parc.r5": "Vocational baccalaureate in electronic and digital systems",
-  "parc.o5": "LYCÉE VAL DE MURIGNY (REIMS) / LYCÉE JEAN PERRIN (SAINT-ANDRÉ, RÉUNION ISLAND)",
+  "parc.o5": "Lycée Val de Murigny (Reims) / Lycée Jean Perrin (Saint-André, Réunion Island)",
   "parc.b5": "A first grounding in systems, signal and methodical fault-finding.",
 
   /* ------------------------------------------- projet professionnel -- */
-  "pp.title": "CAREER PLAN",
+  "pp.title": "Career plan",
   "pp.aside": "Learn, understand, experiment, then build something of my own.",
 
-  "pp.h1": "SHORT TERM · 2026 → 2027",
+  "pp.h1": "Short term · 2026 → 2027",
   "pp.t1": "Getting into the SAP consultant role",
   "pp.b1":
     "SD certification passed, internship at Maped as an SAP SD techno-functional consultant under way until June 2027. The aim is still simple: to understand business processes in depth, what digital transformation really involves, and how an information system actually shapes a company.",
 
-  "pp.h2": "FIRST FIVE YEARS",
+  "pp.h2": "First five years",
   "pp.t2": "Building broad, credible experience",
   "pp.b2":
     "Take on rollout, optimisation, migration and change-management assignments across deliberately varied organisations: small and mid-sized companies, large groups, consultancies and public bodies. A wide grounding rather than premature specialisation.",
 
-  "pp.h3": "MEDIUM TERM",
+  "pp.h3": "Medium term",
   "pp.t3": "Founding my own IT services company",
   "pp.b3":
     "A company built on three realities: process automation and optimisation, the impact of AI on information systems, and France's drive for digital sovereignty — solutions that are well understood, secure and built to last.",
 
-  /* ------------------------------------------------------ transmission -- */
-  "trans.title": "PASSING IT ON",
+  /* ------------------------------------------------------- formations -- */
+  "trans.title": "I also teach",
   "trans.aside": "I design and deliver IT training, from a first program to AI workflows in the workplace.",
 
-  "trans.h1": "BEGINNERS",
+  "trans.h1": "Beginners",
   "trans.t1": "Introduction to programming",
-  "trans.m1": "ALREADY DELIVERED · 2.5 DAYS · 11 LEARNERS",
+  "trans.m1": "Already delivered · 2.5 days · 11 learners",
   "trans.b1":
     "Algorithmics, pseudo-code and first steps in Python: the fundamentals needed to read and write code with confidence. Content adapts to the audience, and can serve as a bridge to a business language such as ABAP. Material written in two versions, one for learners and one for trainers.",
 
-  "trans.h2": "INDIVIDUALS",
+  "trans.h2": "Individuals",
   "trans.t2": "AI tools in everyday life",
-  "trans.m2": "PERSONAL USE · ALL LEVELS",
   "trans.b2":
     "Getting to grips with AI assistants at home: asking the right question, checking an answer, saving time on everyday tasks, while keeping a critical eye and control over your own data.",
 
-  "trans.h3": "PROFESSIONALS",
+  "trans.h3": "Professionals",
   "trans.t3": "AI workflows in the workplace",
-  "trans.m3": "IT AND OTHER SECTORS",
   "trans.b3":
     "Training teams to bring AI into their own work: spotting the tasks that lend themselves to it, designing workflows suited to their field, then putting them in place. In IT, and in any sector where AI brings a real gain.",
 
   /* ---------------------------------------------------------- contact -- */
-  "ct.title": "CONTACT",
+  "ct.title": "Let's work together",
   "ct.lede":
-    "I am an SAP SD techno-functional consultant intern at Maped until 7 June 2027. After that, I am open to any IT opportunity where my skills fit: SAP consulting, business analysis, development.",
-  "ct.mail": "EMAIL",
-  "ct.practical": "PRACTICAL",
+    "I am an SAP SD techno-functional consultant intern at Maped until 7 June 2027. After that, I am open to any IT opportunity where my skills fit: SAP consulting, business analysis, development, training.",
+  "ct.mail": "Email",
+  "ct.practical": "Practical",
   "ct.p1": "Based in Lyon — available across France and Europe",
   "ct.p2": "Full driving licence, own car",
   "ct.p3": "Available from June 2027",
-  "ct.cvTitle": "CURRICULUM VITAE",
 
   /* ----------------------------------------------------------- footer -- */
-  "ft.line": "RAPHAËL LEGROS — DEVELOPER · SAP CONSULTANT · BUSINESS ANALYST, LYON, FRANCE",
-  "ft.built": "BUILT WITH AI ASSISTANCE — CLAUDE (ART DIRECTION), GITHUB COPILOT CLI / CLAUDE OPUS 5 (INTEGRATION AND DEPLOYMENT), MICROSOFT COPILOT (LOGO)",
-  "ft.top": "BACK TO TOP ↑",
-
-  /* Libellés injectés par CSS dans le tableau des projets en vue mobile. */
-  "css.ctx": "CONTEXT",
-  "css.act": "ACTION",
-  "css.res": "OUTCOME",
+  "ft.line": "Raphaël Legros — Developer · SAP Consultant · Business Analyst, Lyon, France",
+  "ft.built": "Built with AI assistance: Claude Design (art direction), Claude Code (integration), Microsoft Copilot (logo).",
+  "ft.top": "Back to top ↑",
 };

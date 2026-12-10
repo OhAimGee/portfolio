@@ -1,7 +1,7 @@
 /* =========================================================================
    app.js — deux choses seulement :
      1. le basculement FR / EN,
-     2. le surlignage de la section courante dans l'index latéral.
+     2. le surlignage de la section courante dans le menu de l'en-tête.
 
    Le français est dans le HTML, l'anglais dans content.js. Sans JavaScript
    la page reste entièrement lisible, en français.
@@ -22,7 +22,7 @@
     fr[node.getAttribute("data-i18n")] = node.innerHTML;
   });
 
-  /* Mêmes clés, mais posées sur title + aria-label (index latéral). */
+  /* Mêmes clés, mais posées sur title + aria-label. */
   var attrNodes = Array.prototype.slice.call(document.querySelectorAll("[data-i18n-attr]"));
 
   attrNodes.forEach(function (node) {
@@ -33,9 +33,6 @@
     title: document.title,
     desc: (document.querySelector('meta[name="description"]') || {}).content || "",
     alt: (document.getElementById("portrait") || {}).alt || "",
-    ctx: "CONTEXTE",
-    act: "ACTION",
-    res: "RÉSULTAT",
   };
 
   function setLang(lang) {
@@ -66,11 +63,6 @@
 
     var portrait = document.getElementById("portrait");
     if (portrait) portrait.alt = en ? dict["hero.alt"] || frMeta.alt : frMeta.alt;
-
-    /* Libellés du tableau des projets en vue mobile (injectés par CSS). */
-    root.style.setProperty("--l-ctx", '"' + (en ? dict["css.ctx"] : frMeta.ctx) + '"');
-    root.style.setProperty("--l-act", '"' + (en ? dict["css.act"] : frMeta.act) + '"');
-    root.style.setProperty("--l-res", '"' + (en ? dict["css.res"] : frMeta.res) + '"');
 
     var btn = document.getElementById("lang");
     if (btn) {
@@ -109,9 +101,9 @@
   var initial = pickLang();
   if (initial === "en") setLang("en"); else setLang("fr");
 
-  /* ------------------------------------------------------------- index -- */
+  /* -------------------------------------------------------------- menu -- */
 
-  var links = Array.prototype.slice.call(document.querySelectorAll('.index a[href^="#"]'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a[href^="#"]'));
 
   if (links.length && "IntersectionObserver" in window) {
     var byId = {};
@@ -135,7 +127,7 @@
         links.forEach(function (link) { link.removeAttribute("aria-current"); });
         if (byId[id]) byId[id].setAttribute("aria-current", "true");
       },
-      { rootMargin: "-58px 0px -55% 0px", threshold: [0.05, 0.3, 0.6] }
+      { rootMargin: "-80px 0px -55% 0px", threshold: [0.05, 0.3, 0.6] }
     );
 
     targets.forEach(function (section) { observer.observe(section); });

@@ -66,7 +66,7 @@ window.EN = {
   "profil.k1": "Certification",
   "profil.v1": "SAP S/4HANA Sales",
   "profil.d1":
-    "C_TS462 passed with a score of 100%, after 910 hours of SAP ERP consultant training — SproCLUB / CCI Lyon Formation Pro.",
+    "C_TS462 passed with a score of 100%, after 910 hours of SAP ERP consultant training — SproCLUB / CCI Lyon Formation Pro. Master's-level equivalent (French Bac +5).",
   "profil.k2": "Delivered",
   "profil.v2": "6 S/4HANA assignments",
   "profil.d2":
@@ -162,18 +162,12 @@ window.EN = {
   "parc.title": "BACKGROUND",
   "parc.aside": "A career change, but not a clean break: the through-line has been the same for fifteen years.",
   "parc.certified": "✓ CERTIFIED",
-  "parc.soon": "◇ PLANNED",
-
-  "parc.r0": "APEL — accreditation of prior experiential learning, Bachelor + 4 level in software development",
-  "parc.o0": "ACCREDITATION OF PRIOR EXPERIENTIAL LEARNING",
-  "parc.b0":
-    "A process under way to have my development experience formally recognised at Bachelor + 4 level: professional qualification, delivered web projects, ABAP work and open-source guidance tools.",
 
   "parc.internStatus": "● CURRENT",
   "parc.internRole": "SAP SD techno-functional consultant",
   "parc.internBody": "Six-month internship, from 7 December 2026 to 7 June 2027. Assignments covered by a non-disclosure agreement.",
 
-  "parc.r1": "SAP ERP Consultant certification — SD specialisation",
+  "parc.r1": "SAP ERP Consultant certification — SD specialisation · master's-level equivalent",
   "parc.b1":
     "SD and MM business processes, S/4HANA configuration, data migration, requirements gathering, ABAP fundamentals. 910 hours of training; C_TS462 certification (S/4HANA Sales) passed with 100%.",
   "parc.r2": "Commis · Cook · Chef de partie · Sous-chef · Head chef",
@@ -211,20 +205,25 @@ window.EN = {
 
   /* ------------------------------------------------------ transmission -- */
   "trans.title": "PASSING IT ON",
-  "trans.aside": "What I build, I document and explain.",
+  "trans.aside": "I design and deliver IT training, from a first program to AI workflows in the workplace.",
 
-  "trans.t1": "Introduction to programming — a taught course",
-  "trans.m1": "2.5 DAYS · 11 TRAINEE SAP CONSULTANTS",
+  "trans.h1": "BEGINNERS",
+  "trans.t1": "Introduction to programming",
+  "trans.m1": "ALREADY DELIVERED · 2.5 DAYS · 11 LEARNERS",
   "trans.b1":
-    "Algorithmics, pseudo-code and Python fundamentals, built as an explicit bridge to ABAP: typing, internal tables, FORM / PERFORM modularisation, IMPORTING / EXPORTING parameters. Course material written in two versions, one for learners and one for trainers.",
-  "trans.m2": "WEB APP · HTML, CSS, JS",
+    "Algorithmics, pseudo-code and first steps in Python: the fundamentals needed to read and write code with confidence. Content adapts to the audience, and can serve as a bridge to a business language such as ABAP. Material written in two versions, one for learners and one for trainers.",
+
+  "trans.h2": "INDIVIDUALS",
+  "trans.t2": "AI tools in everyday life",
+  "trans.m2": "PERSONAL USE · ALL LEVELS",
   "trans.b2":
-    "A guidance tool helping future consultants identify the SAP module that best fits their profile. Install notes written in French, English and Spanish.",
-  "trans.m3": "WEB APP · SAME APPROACH",
+    "Getting to grips with AI assistants at home: asking the right question, checking an answer, saving time on everyday tasks, while keeping a critical eye and control over your own data.",
+
+  "trans.h3": "PROFESSIONALS",
+  "trans.t3": "AI workflows in the workplace",
+  "trans.m3": "IT AND OTHER SECTORS",
   "trans.b3":
-    "A second tool built on the same questionnaire principle, widening the range of profiles covered.",
-  "trans.link": "VIEW THE REPOSITORY →",
-  "trans.link2": "VIEW THE REPOSITORY →",
+    "Training teams to bring AI into their own work: spotting the tasks that lend themselves to it, designing workflows suited to their field, then putting them in place. In IT, and in any sector where AI brings a real gain.",
 
   /* ---------------------------------------------------------- contact -- */
   "ct.title": "CONTACT",

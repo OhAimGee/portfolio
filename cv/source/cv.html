@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>CV — Raphaël Legros — Développeur, Consultant SAP, Business Analyst</title>
+<meta name="author" content="Raphaël Legros">
+<!--
+  Source du CV téléchargeable (cv/CV-Raphael-Legros-SAP-SD-MM.pdf).
+  Pour régénérer le PDF : ouvrir ce fichier dans Chrome ou Edge, Ctrl/Cmd + P,
+  destination « Enregistrer au format PDF », format A4, marges « Aucune »,
+  cocher « Graphiques d'arrière-plan ». Le document doit tenir sur une page.
+-->
+<style>
+  @page { size: A4; margin: 0; }
+
+  :root {
+    --ink: #1f2937;
+    --ink-soft: #4b5563;
+    --ink-faint: #6b7280;
+    --accent: #1f62c4;
+    --rule: #d6dde8;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html, body {
+    width: 210mm;
+    height: 297mm;
+  }
+
+  body {
+    font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
+    font-size: 9.4pt;
+    line-height: 1.36;
+    color: var(--ink);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .page {
+    width: 210mm;
+    height: 297mm;
+    padding: 12mm 15mm 10mm;
+    overflow: hidden;
+  }
+
+  a { color: var(--accent); }
+
+  /* ------------------------------------------------------------ header -- */
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-bottom: 3.5mm;
+    border-bottom: 0.6pt solid var(--rule);
+  }
+  .header__name {
+    font-size: 27pt;
+    font-weight: 300;
+    letter-spacing: 0.2pt;
+    line-height: 1.1;
+    color: #111827;
+  }
+  .header__name strong { font-weight: 700; }
+  .header__title {
+    margin-top: 2.2mm;
+    font-size: 13pt;
+    color: var(--accent);
+  }
+  .header__contact { margin-top: 1.4mm; color: var(--ink-soft); }
+  .header__photo {
+    width: 31mm;
+    height: 31mm;
+    object-fit: cover;
+    object-position: 50% 18%;
+  }
+
+  .summary {
+    margin-top: 3mm;
+    text-align: justify;
+    color: var(--ink);
+  }
+
+  /* ----------------------------------------------------------- sections -- */
+  .section { margin-top: 3.2mm; }
+  .section__title {
+    font-size: 10pt;
+    font-weight: 700;
+    letter-spacing: 2.6pt;
+    color: var(--accent);
+    padding-bottom: 1mm;
+    border-bottom: 1pt solid var(--accent);
+    margin-bottom: 2mm;
+  }
+  .subhead {
+    font-size: 11pt;
+    font-weight: 700;
+    margin: 1.8mm 0 0.6mm;
+  }
+
+  .item { margin-top: 1.2mm; }
+  .item__head {
+    display: flex;
+    justify-content: space-between;
+    gap: 4mm;
+    font-weight: 700;
+  }
+  .item__head span:first-child span { font-weight: 400; }
+  .item__date { font-weight: 400; color: var(--accent); white-space: nowrap; }
+  .item__org { color: var(--ink-faint); }
+
+  ul { list-style: none; margin-top: 0.6mm; }
+  li { position: relative; padding-left: 4mm; margin-top: 0.4mm; }
+  li::before {
+    content: "";
+    position: absolute;
+    left: 0.8mm;
+    top: 0.62em;
+    width: 1.3mm;
+    height: 1.3mm;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+
+  .skills p { margin-top: 0.8mm; }
+  .skills strong { font-weight: 700; }
+  sup { line-height: 0; font-size: 0.7em; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header class="header">
+    <div>
+      <h1 class="header__name">RAPHAËL <strong>LEGROS</strong></h1>
+      <p class="header__title">Développeur - Consultant SAP - Business Analyst</p>
+      <p class="header__contact">raphael.legros51@gmail.com · 07.62.55.32.42 · Lyon · Permis B</p>
+      <p><a href="https://github.com/OhAimGee/Portfolio-SAP">Portfolio</a> - <a href="https://www.linkedin.com/in/raphaellegros51/">LinkedIn</a> - <a href="https://github.com/OhAimGee/">GitHub</a> – <a href="https://ohaimgee.github.io/portfolio/">Web CV</a></p>
+    </div>
+    <img class="header__photo" src="../../assets/img/portrait.png" alt="Portrait de Raphaël Legros">
+  </header>
+
+  <p class="summary">Consultant SAP certifié SD (C_TS462, 100 %), en stage de consultant technico-fonctionnel SD chez Maped jusqu'en juin 2027. Formé sur S/4HANA selon la méthodologie SAP Activate : gap analysis, spécifications, paramétrage et tests du flux Order to Cash, migration de données, formation utilisateur et debug ABAP. Développeur de formation, je maîtrise les outils IA et sais former à leur usage. 15 ans de restauration m'ont appris à évoluer sous pression. Ouvert à toute opportunité dans l'IT à partir de juin 2027.</p>
+
+  <section class="section">
+    <h2 class="section__title">EXPÉRIENCES</h2>
+
+    <div class="item">
+      <p class="item__head"><span>Consultant technico-fonctionnel SD — <span>stage chez Maped</span></span><span class="item__date">déc. 2026 – juin 2027</span></p>
+      <ul>
+        <li>Stage de fin de formation de six mois. Missions couvertes par un accord de confidentialité.</li>
+      </ul>
+    </div>
+
+    <p class="subhead">Projets SAP réalisés en formation</p>
+    <ul>
+      <li><strong>Paramétrage</strong> — Paramétrage complet d'un flux SD Order to Cash dans S/4HANA, de la commande à la facturation.</li>
+      <li><strong>Tests</strong> — Rédaction et exécution d'un plan de test sur ce même flux Order to Cash.</li>
+      <li><strong>Spécifications fonctionnelles</strong> — Rédaction d'une spécification fonctionnelle, à la suite d'une Gap Analysis (WRICEF).</li>
+      <li><strong>Migration de données</strong> — Réalisation d'une migration de données de masse depuis un système non-SAP vers un système SAP.</li>
+      <li><strong>Debug ABAP</strong> — Résolution d'un ticket utilisateur sur un programme issu d'un développement spécifique.</li>
+      <li><strong>Formation utilisateur</strong> — Rédaction d'un kit complet de formation destiné à des end-users.</li>
+      <li><strong>Veille sectorielle</strong> — Veille effectuée auprès d'une entreprise fictive dans le secteur de l'agroalimentaire.</li>
+    </ul>
+
+    <p class="subhead">Formation et transmission</p>
+    <ul>
+      <li><strong>Initiation à la programmation (2026)</strong> — Formation de 2,5 jours animée auprès de 11 co-apprenants consultants SAP, en passerelle vers l'ABAP.</li>
+      <li><strong>Formations IT proposées</strong> — Initiation à la programmation pour débutants, prise en main des outils IA pour les particuliers, mise en place de workflows IA métier pour les professionnels.</li>
+    </ul>
+
+    <p class="subhead">Parcours professionnel</p>
+    <div class="item">
+      <p class="item__head"><span>Commis de cuisine – Cuisinier – Chef de partie – 2<sup>nd</sup> de cuisine – Chef de cuisine</span><span class="item__date">2011 - 2026</span></p>
+      <p class="item__org">Hanoi Ca Phe (Lyon) – Au Bureau (Reims) – Voyou (Nancy) – Mahé Labourdonnais (La Réunion) &amp; plus encore</p>
+      <ul>
+        <li>Coordination d'équipe en flux tendu, arbitrage des priorités en temps réel, tenue des délais. Connaissance terrain du secteur HCR et agroalimentaire.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section__title">FORMATIONS</h2>
+    <div class="item">
+      <p class="item__head"><span>Certification Consultant ERP SAP – spécialisation SD · équivalent Bac +5</span><span class="item__date">mai 2026 – déc. 2026</span></p>
+      <p>SPROCLUB / CCI Lyon Formation Pro – 910 h : process O2C, paramétrage S/4HANA, migration de données, ABAP. Certification SAP C_TS462 (S/4HANA Sales) obtenue avec 100 %.</p>
+    </div>
+    <div class="item">
+      <p class="item__head"><span>Titre Professionnel Développeur Web et Web Mobile – Bac +2</span><span class="item__date">2022</span></p>
+      <p class="item__org">ID Formation, Reims – HTML, CSS, JS, PHP, MySQL</p>
+    </div>
+    <div class="item">
+      <p class="item__head"><span>Bac Pro Systèmes électroniques et numériques</span><span class="item__date">2011</span></p>
+      <p class="item__org">Lycée Val de Murigny (Reims) / Lycée Jean Perrin (Saint-André de la Réunion)</p>
+    </div>
+  </section>
+
+  <section class="section skills">
+    <h2 class="section__title">COMPÉTENCES</h2>
+    <p><strong>Hard skills :</strong> Process O2C – Paramétrage S/4HANA – Tests – ABAP – Migration de données – Documentation – SAP&nbsp;Activate</p>
+    <p><strong>Skills IT :</strong> HTML/CSS, JS/TS, React Native/Express, MySQL/PostgreSQL, Python, PHP, C/C++, Shell, Git, Unity, WordPress.</p>
+    <p><strong>IA :</strong> Joule, l'IA de SAP (certification en cours) – IA générative appliquée aux workflows professionnels.</p>
+    <p><strong>Soft skills :</strong> Capacité d'écoute, Pédagogue, Vulgarisateur technique, Rigoureux, Sens des priorités, Clairvoyant, Leader naturel</p>
+    <p><strong>Langues :</strong> Français – English (fluent) – Créole réunionnais (courant)</p>
+  </section>
+
+</div>
+</body>
+</html>

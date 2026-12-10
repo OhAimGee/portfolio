@@ -200,6 +200,6 @@ window.EN = {
 
   /* ----------------------------------------------------------- footer -- */
   "ft.line": "Raphaël Legros — Developer · SAP Consultant · Business Analyst, Lyon, France",
-  "ft.built": "Built with AI assistance: Claude Design (art direction), Claude Code (integration), Microsoft Copilot (logo).",
+  "ft.built": "Built with AI assistance: Claude Design (art direction), Claude Code (integration).",
   "ft.top": "Back to top ↑",
 };

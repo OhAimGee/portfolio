@@ -66,7 +66,7 @@ window.EN = {
   "profil.k1": "Certification",
   "profil.v1": "SAP S/4HANA Sales",
   "profil.d1":
-    "C_TS462 passed with a score of 100%, after 910 hours of SAP ERP consultant training — SproCLUB / CCI Lyon Formation Pro. Equivalent to a master's degree (French Bac +5).",
+    "C_TS462 passed with a score of 100%, after 910 hours of SAP ERP consultant training — SproCLUB / CCI Lyon Formation Pro. Master's-level equivalent (French Bac +5).",
   "profil.k2": "Delivered",
   "profil.v2": "6 S/4HANA assignments",
   "profil.d2":

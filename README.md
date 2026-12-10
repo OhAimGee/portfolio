@@ -17,6 +17,7 @@ assets/js/content.js    la traduction anglaise, et rien d'autre
 assets/js/app.js        bascule FR/EN + surlignage de l'index latéral
 assets/img/             portrait.png, logo.png
 cv/                     CV-Raphael-Legros-SAP-SD-MM.pdf (CV téléchargeable)
+cv/source/              cv.html + portrait-cv.jpg (source du CV PDF)
 ```
 
 ## Bilingue
@@ -39,7 +40,7 @@ jour sans recharger la page — `…/?lang=en` est partageable tel quel.
 ## Mise en place
 
 1. Remplacer les fichiers existants du dépôt par ceux-ci.
-2. Remplacer le PDF du CV dans `cv/CV-Raphael-Legros-SAP-SD-MM.pdf`. Pour éviter une ancienne version en cache, modifier aussi le paramètre `v` des deux liens dans `index.html`.
+2. Mettre à jour le CV : modifier `cv/source/cv.html`, l'ouvrir dans Chrome ou Edge, puis Ctrl/Cmd + P → « Enregistrer au format PDF », format A4, marges « Aucune », « Graphiques d'arrière-plan » coché. Le CV doit tenir sur une page. Enregistrer le résultat sous `cv/CV-Raphael-Legros-SAP-SD-MM.pdf`, puis, pour éviter une ancienne version en cache, modifier le paramètre `v` des deux liens dans `index.html`.
 3. Vérifier l'URL canonique dans `<head>` si le site n'est pas servi depuis `ohaimgee.github.io/portfolio/`.
 
 ## Personnaliser

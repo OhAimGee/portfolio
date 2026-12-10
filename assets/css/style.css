@@ -353,6 +353,8 @@ a:hover { color: var(--accent-dark); }
 /* ------------------------------------------------------------- contact -- */
 
 .contact { padding: 72px 0; color: #FFFFFF; background: var(--accent); }
+/* the default accent outline would vanish on the accent background */
+.contact :focus-visible { outline-color: #FFFFFF; }
 .contact__inner { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; }
 .contact__main { flex: 999 1 480px; }
 .contact h2 {
@@ -370,7 +372,7 @@ a:hover { color: var(--accent-dark); }
   padding: 8px 0;
   border-bottom: 1px solid rgba(255, 255, 255, 0.2);
 }
-.contact__links .label { min-width: 88px; color: #CFDDF7; }
+.contact__links .label { min-width: 88px; color: #FFFFFF; }
 .contact__links a { color: #FFFFFF; font-weight: 600; font-size: 17px; }
 .contact__links a:hover { color: #E3ECFB; }
 
@@ -384,7 +386,7 @@ a:hover { color: var(--accent-dark); }
   border-radius: var(--radius);
   box-shadow: 0 12px 32px rgba(10, 30, 80, 0.25);
 }
-.contact__box .label { color: #CFDDF7; }
+.contact__box .label { color: #FFFFFF; }
 .list--light { margin-top: 0; color: #FFFFFF; }
 .list--light li::before { background: #FFFFFF; }
 

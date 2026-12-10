@@ -3,9 +3,9 @@
 Site statique développé avec l'assistance de l'IA. Aucune dépendance, aucun build.
 
 Outils utilisés : **Claude Design** pour la direction graphique et les
-maquettes, **Claude Code** pour l'intégration, les correctifs et le déploiement,
-**Microsoft Copilot** pour le logo. Le code produit est du HTML, CSS et JavaScript standard, relu et validé
-avant publication.
+maquettes, **Claude Code** pour l'intégration, les correctifs et le déploiement.
+Le code produit est du HTML, CSS et JavaScript standard, relu et validé avant
+publication.
 
 ## Contenu
 
@@ -14,7 +14,8 @@ index.html              français écrit en dur — s'affiche sans JavaScript
 assets/css/style.css
 assets/js/content.js    la traduction anglaise, et rien d'autre
 assets/js/app.js        bascule FR/EN + surlignage du menu
-assets/img/             portrait.jpg (affiché), portrait.png (original), logos
+assets/img/             portrait.jpg (affiché), portrait.png (original),
+                        icon-*.png (icône « RL. »), anciens logos dorés
 cv/                     CV-Raphael-Legros-SAP-SD-MM.pdf (CV téléchargeable)
 cv/source/              cv.html + portrait-cv.jpg (source du CV PDF)
 ```
